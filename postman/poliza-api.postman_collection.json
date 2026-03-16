@@ -1,0 +1,81 @@
+{
+  "info": {
+    "name": "Poliza API",
+    "_postman_id": "123-poliza-api",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Listar Polizas",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-api-key",
+            "value": "123456"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:8080/polizas?tipo=COLECTIVA&estado=ACTIVA",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "polizas"
+          ],
+          "query": [
+            {
+              "key": "tipo",
+              "value": "COLECTIVA"
+            },
+            {
+              "key": "estado",
+              "value": "ACTIVA"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Renovar Poliza",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-api-key",
+            "value": "123456"
+          }
+        ],
+        "url": "http://localhost:8080/polizas/1/renovar"
+      }
+    },
+    {
+      "name": "Cancelar Poliza",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "x-api-key",
+            "value": "123456"
+          }
+        ],
+        "url": "http://localhost:8080/polizas/1/cancelar"
+      }
+    },
+    {
+      "name": "Listar Riesgos",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "x-api-key",
+            "value": "123456"
+          }
+        ],
+        "url": "http://localhost:8080/polizas/1/riesgos"
+      }
+    }
+  ]
+}
